@@ -1,0 +1,24 @@
+{
+  "name": "chai-refund-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Terminal refund chatbot for Chai Corner Cafe, built with React Ink and Gemini.",
+  "scripts": {
+    "start": "tsx src/main.tsx",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@inkjs/ui": "^2.0.0",
+    "dotenv": "^18.0.10",
+    "ink": "^8.0.0",
+    "react": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "tsx": "^4.23.16",
+    "typescript": "~5.9.3"
+  }
+}
